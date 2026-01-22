@@ -1,0 +1,79 @@
+/* Body aur Background setup */
+body {
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%); /* Light and clean color */
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Main Container */
+.container {
+    text-align: center;
+}
+
+/* Piano ka Outer Frame (Border Effect) */
+.piano {
+    display: flex;
+    background: #1a1a1a; /* Dark wooden/plastic frame look */
+    padding: 15px 10px 10px 10px;
+    border-radius: 12px;
+    box-shadow: 0 30px 60px rgba(0,0,0,0.4), 
+                inset 0 2px 5px rgba(255,255,255,0.2);
+    position: relative;
+    border-bottom: 10px solid #000;
+}
+
+/* Piano Keys ki Styling */
+.key {
+    width: 70px;
+    height: 250px;
+    background: linear-gradient(to bottom, #eee 0%, #fff 100%);
+    border: 1px solid #bbb;
+    border-radius: 0 0 8px 8px;
+    margin: 3px;
+    cursor: pointer;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    padding-bottom: 20px;
+    font-weight: bold;
+    font-size: 1.1rem;
+    color: #888;
+    transition: all 0.1s ease;
+    
+    /* 3D Depth effect */
+    box-shadow: 0 6px #ccc, 
+                0 10px 15px rgba(0,0,0,0.15);
+    
+    border-top: none;
+    outline: none;
+    -webkit-tap-highlight-color: transparent;
+}
+
+/* Hover par thoda sa color change */
+.key:hover {
+    background: #fdfdfd;
+    color: #333;
+}
+
+/* Press hone par real piano feel (Border effect inside) */
+.key:active {
+    background: #e0e0e0;
+    transform: translateY(6px); /* Button niche dabega */
+    box-shadow: 0 2px #999, 
+                inset 0 5px 10px rgba(0,0,0,0.1);
+    color: #000;
+}
+
+/* Key label (A, B, C...) ko sundar banane ke liye */
+.key::after {
+    content: '';
+    width: 80%;
+    height: 2px;
+    background: rgba(0,0,0,0.05);
+    position: absolute;
+    bottom: 40px;
+}
